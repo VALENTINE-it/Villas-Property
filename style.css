@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(home.jpeg);
+   
+}
+
+header{
+  position: sticky;
+   display: flex;
+   border-bottom: solid ; 
+   border-width: 1px;
+   height: 80px;
+   border-radius: 10px;
+   z-index: 10;
+
+  position: fixed;
+  top: 0; 
+  width: 100%; 
+  z-index: 10; 
+
+}
+
+h1{
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+nav{
+padding-top: 15px;
+padding-left: 200px;
+
+}
+
+nav ul{
+    display:flex;
+    list-style: none;
+padding-top: 15px;
+}
+
+#h4{
+text-decoration: underline black 5px;
+
+}
+
+nav ul li a{
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+
+nav ul li a:hover{
+    text-decoration: underline;
+    
+}
+
+button{
+    padding: 5px;
+    background-color: transparent;
+    height: fit-content;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 30px;
+    
+}
+
+.p{
+    padding-top: 200px;
+    padding-left: 100px;
+    color:white;
+  font-family: "Manufacturing Consent", system-ui;
+  font-weight: 50px;
+  font-style: normal;
+  font-size: 45px;
+}
+
+p{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.image{
+    padding-top: 10px;
+    margin: 10px;
+    height: 30vh ;
+    display: flex;
+}
+
+button:hover{
+    background-color:white;
+    color: black;
+}
+
+.btn1{
+    margin-left: 70px;
+}
+
+.btn1 a{
+    text-decoration: none;
+    color: black;
+}
+
+#btn2{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    margin:40px 0px 0px 550px;
+    border: none;
+}
+
+#btn2 a{
+    text-decoration: none;
+    color: #000;
+}
+
+#btn2:hover{
+    cursor: pointer;
+    background-color: #999;
+    transition: ease-in-out 0.1s;
+}
+
+#btn2:active{
+    background-color: #000;
+    color: white;
+}
+
+footer{
+    background-color: black;
+    padding: 15px;
+    margin-top: 37px;
+    text-align: center;
+    color: white;
+}
+
+.footer-text {
+    font-size: 0.9em;
+}
+
+.footer-text p {
+    margin: 0;
+}
+
+.footer-text a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+    color: white;
+}

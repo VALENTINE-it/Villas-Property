@@ -1,0 +1,190 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aqua;
+}
+
+header{
+    background-color:white;
+   display: flex;
+   border-bottom: solid black; 
+   height: 80px;
+   border-radius: 10px;
+}
+
+h1{
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    padding-top: 20px;
+    color: white;
+}
+
+nav{
+padding-top: 15px;
+padding-left: 200px;
+
+}
+
+nav ul{
+    display:flex;
+    list-style: none;
+padding-top: 15px;
+}
+
+
+nav ul li a{
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    
+}
+
+
+
+nav ul li a:hover{
+    text-decoration: underline;
+
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    background-color:black;
+   display: flex;
+   border-bottom: solid black; 
+   height: 80px;
+   border-radius: 10px;
+   color:black;
+   z-index: 10;
+   top: 0;
+    position: sticky;
+}
+
+#h1{
+    color: black;
+    text-decoration: underline;
+}
+
+nav{
+padding-top: 15px;
+padding-left: 200px;
+
+}
+
+nav ul{
+    display:flex;
+    list-style: none;
+padding-top: 15px;
+}
+
+
+nav ul li a{
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+
+    
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+   
+}
+
+#container{
+     background-color: rgb(76, 70, 70);
+    width: 1200px;
+    height: 475px;
+    margin-left: 50px;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.form{
+    background-color: white;
+    color:black;
+    margin-left: 405px;
+    width: 450px;
+    height:370px;
+    padding-left: 10px;
+   margin-top: 70px;
+   border-radius: 20px;
+    
+}
+
+input{
+    width:300px;
+    height: 5vh;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+textarea{
+    width: 400px;
+    height: 15vh;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+     background-color: rgb(76, 70, 70);
+    height: fit-content;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 5px;
+    margin-left: 150px;
+}
+
+p{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+button:hover{
+background-color: transparent;
+border: solid black;
+border-width: 2px;
+transition: ease-in-out 1s;
+}
+
+
+footer{
+    background-color: black;
+    padding: 15px;
+    margin-top: 37px;
+    text-align: center;
+    color: white;
+}
+
+.footer-text {
+    font-size: 0.9em;
+}
+
+.footer-text p {
+    margin: 0;
+}
+
+.footer-text a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+    color: white;
+}
